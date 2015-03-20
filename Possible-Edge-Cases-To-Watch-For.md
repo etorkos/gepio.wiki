@@ -1,0 +1,1 @@
+* What if user accidentally does not give or refuses to give location?
