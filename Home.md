@@ -1,6 +1,11 @@
-Welcome to the Spectaculum wiki!
+Welcome to the Gepio wiki!
 
-Time to plan. We need to source input (Foursquare, tripadvisor, yelp, gothamist?), users/sockets/voting (random num decider between options button), schema design, page layout, output features (tickets, sharing cost app integration?)
+USER FEEDBACK so far:
+Main page slightly confusing, could make it more intuitive
+Sign up not redirecting to settings all the time!?
+Background seems dark for most of the uses, fitting for nightlife though. Maybe use a brighter color profile.
+display system was accordion-like?
+some issue copying text addresses.
 
-A social platform for group event planning.
-Utilizing crowd sourcced reviews, we generate dynamic conent based on group preferences.
+Presentation feedback:
+Opentable integration would make things easier, with little effort.
